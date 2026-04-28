@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0071CCBC-A046-4410-A11D-8F7A89289FA2}|SDT_FA1_Q3Form\\SDT_FA1_Q3Form.csproj|C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\sdt_fa1_q3form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0071CCBC-A046-4410-A11D-8F7A89289FA2}|SDT_FA1_Q3Form\\SDT_FA1_Q3Form.csproj|solutionrelative:sdt_fa1_q3form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0071CCBC-A046-4410-A11D-8F7A89289FA2}|SDT_FA1_Q3Form\\SDT_FA1_Q3Form.csproj|c:\\users\\blessing shabangu\\documents\\code for sdt\\sdt_fa1_q3form\\sdt_fa1_q3form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0071CCBC-A046-4410-A11D-8F7A89289FA2}|SDT_FA1_Q3Form\\SDT_FA1_Q3Form.csproj|solutionrelative:sdt_fa1_q3form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0071CCBC-A046-4410-A11D-8F7A89289FA2}|SDT_FA1_Q3Form\\SDT_FA1_Q3Form.csproj|c:\\users\\blessing shabangu\\documents\\code for sdt\\sdt_fa1_q3form\\sdt_fa1_q3form\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0071CCBC-A046-4410-A11D-8F7A89289FA2}|SDT_FA1_Q3Form\\SDT_FA1_Q3Form.csproj|solutionrelative:sdt_fa1_q3form\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\SDT_FA1_Q3Form\\Form1.cs",
+              "RelativeDocumentMoniker": "SDT_FA1_Q3Form\\Form1.cs",
+              "ToolTip": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\SDT_FA1_Q3Form\\Form1.cs [Design]",
+              "RelativeToolTip": "SDT_FA1_Q3Form\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T06:56:57.039Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\SDT_FA1_Q3Form\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "SDT_FA1_Q3Form\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\SDT_FA1_Q3Form\\Form1.Designer.cs",
+              "RelativeToolTip": "SDT_FA1_Q3Form\\Form1.Designer.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAcwIgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T06:42:22.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\SDT_FA1_Q3Form\\Form1.cs",
+              "RelativeDocumentMoniker": "SDT_FA1_Q3Form\\Form1.cs",
+              "ToolTip": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q3Form\\SDT_FA1_Q3Form\\Form1.cs",
+              "RelativeToolTip": "SDT_FA1_Q3Form\\Form1.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T06:42:09.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

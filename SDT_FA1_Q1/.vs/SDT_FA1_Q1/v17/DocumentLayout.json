@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D967DD0-25F0-4ACE-ACE1-101D4101F2C7}|SDT_FA1_Q1\\SDT_FA1_Q1.csproj|c:\\users\\blessing shabangu\\documents\\code for sdt\\sdt_fa1_q1\\sdt_fa1_q1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D967DD0-25F0-4ACE-ACE1-101D4101F2C7}|SDT_FA1_Q1\\SDT_FA1_Q1.csproj|solutionrelative:sdt_fa1_q1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q1\\SDT_FA1_Q1\\Program.cs",
+              "RelativeDocumentMoniker": "SDT_FA1_Q1\\Program.cs",
+              "ToolTip": "C:\\Users\\Blessing Shabangu\\Documents\\Code for SDT\\SDT_FA1_Q1\\SDT_FA1_Q1\\Program.cs",
+              "RelativeToolTip": "SDT_FA1_Q1\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwCYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T18:59:57.82Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
